@@ -1,0 +1,394 @@
+@media screen and (max-width: 1339px) {
+    .hero__container {
+        justify-content: flex-start;
+    }
+
+    .hero__heading {
+        margin: 102px auto 0 19px;
+    }
+
+    .hero__image {
+        display: none;
+    }
+
+    .hero__photographer-photo {
+        padding-left: 5px;
+    }
+}
+
+@media screen and (max-width: 1315px) {
+    .price__cards {
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width: 1258px) {
+    .price__cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .price__card {
+        min-width: 320px;
+        min-height: 500px;
+    }
+
+    .price__card:nth-child(odd) {
+        justify-self: end;
+    }
+}
+
+
+@media screen and (max-width: 1110px) {
+    .hero__best-line {
+        height: 432px;
+    }
+
+    .hero__title {
+        font-size: 68px;
+        line-height: 80px;
+    }
+
+    .about__container {
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+    }
+
+    .about__item {
+        max-width: 100%;
+    }
+
+    .about__item:last-child .about__text {
+        margin-bottom: 0;
+    }
+
+    .about__img {
+        margin-bottom: 35px;
+    }
+
+    .pic-2 {
+        margin-bottom: 35px;
+    }
+
+    .pic-3 {
+        display: none;
+    }
+
+    .section__description {
+        margin-bottom: 39px;
+    }
+
+    .faq__container {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .faq__questions {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    @media (hover: hover) and (pointer: fine) {
+        .price__card:hover{
+            border: 1px solid #222222;
+        }
+    }
+}
+
+@media screen and (max-width: 823px) {
+    .hero__photographer,
+    .hero__photographer-photo {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .logo {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 3;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .burger,
+    .mobile__menu,
+    .footer__nav {
+        display: block;
+    }
+
+    .burger {
+        position: absolute;
+        right: 0;
+        top: 2px;
+        z-index: 2;
+        padding: 23px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 6px;
+        cursor: pointer;
+        transition: transform 0.2s ease-in-out;
+    }
+
+    .burger__line-small {
+        width: 12px;
+        height: 2px;
+        background-color: #FFFFFF;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .burger__line-big {
+        width: 20px;
+        height: 2px;
+        background-color: #FFFFFF;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .burger.open {
+        top: 6px;
+        right: -1px;
+    }
+
+    .burger.open .burger__line-small {
+        transform: rotate(45deg);
+        width: 20px;
+    }
+
+    .burger.open .burger__line-big {
+        transform: rotate(-45deg) translate(6px, -6px);
+    }
+
+    .mobile__menu {
+        flex-direction: column;
+        position: fixed;
+        z-index: 1;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: #222222;
+        transform: translateX(100%);
+        overflow: hidden;
+    }
+
+    .mobile__menu-header {
+        display: flex;
+        justify-content: space-between;
+        height: 60px;
+    }
+
+    .mobile__logo {
+        height: 60px;
+    }
+
+    .mobile__menu .nav__list {
+        flex-direction: column;
+        transform: translateY(-10%);
+    }
+
+    .nav__mobile {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+
+    .nav__list {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        text-transform: uppercase;
+    }
+
+    .nav__item {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav__link {
+        display: block;
+        padding: 17px 20px 18px 20px;
+    }
+
+    .hero__advantages {
+        margin-bottom: 40px;
+    }
+
+    .hero__title {
+        margin-bottom: 38px;
+    }
+
+    .portfolio__scroll-left,
+    .portfolio__scroll-right {
+        display: none;
+    }
+
+    .price__card-info {
+        margin-bottom: 40px;
+    }
+}
+
+@media screen and (max-width: 753px) {
+    .hero__best,
+    .scroll-down {
+        display: none;
+    }
+
+    .hero__container {
+        flex-direction: column;
+    }
+
+    .hero__heading {
+        margin: 0 0 0 19px;
+    }
+
+    .hero__photographer {
+        max-width: 220px;
+        margin-left: auto;
+    }
+
+    .hero__photographer-photo {
+        margin-bottom: 60px;
+    }
+}
+
+@media screen and (max-width: 699px) {
+    .price__cards {
+        grid-template-columns: 1fr;
+    }
+
+    .price__card:nth-child(odd),
+    .price__card:nth-child(even) {
+        min-width: 94%;
+        justify-self: center;
+    }
+
+    .footer__form {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .form__input {
+        margin-right: 0;
+    }
+
+    .form__btn {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 573px) {
+    .footer__nav {
+        width: 100%;
+    }
+
+    .footer .nav__list {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .footer__nav {
+        width: 100%;
+    }
+
+    .footer__nav .nav__list {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .popup__form-container {
+        width: 100%;
+    }
+
+    .popup__form-container {
+        padding: 60px 20px;
+    }
+}
+
+@media screen and (max-width: 442px) {
+    .hero__title {
+        font-size: 56px;
+        line-height: 64px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .hero {
+        padding: 60px 0 60px 0;
+    }
+
+    .hero__advantages {
+        justify-content: space-between;
+        gap: 10px;
+        margin: 0 20px 42px 0;
+    }
+
+    .hero__advantages-item:not(:last-child) {
+        margin-right: 0;
+    }
+
+    .hero__title {
+        margin-bottom: 38px;
+    }
+
+    .hero__photographer-photo {
+        padding: 0;
+    }
+
+    .section__description {
+        margin-bottom: 40px;
+    }
+
+    .about__img {
+        max-width: 340px;
+        margin-bottom: 34px;
+    }
+
+    .portfolio__heading {
+        max-width: 311px;
+    }
+
+    .price {
+        padding: 61px 0 58px 0;
+    }
+
+    .faq {
+        padding: 62px 0 60px 0;
+    }
+
+    .footer__nav .nav__link {
+        padding: 18px 20px 17px 20px;
+    }
+}
+
+@media screen and (max-width: 379px) {
+    .hero__title {
+        font-size: 47px;
+    }
+
+    .hero__advantages-number {
+        font-size: 45px;
+    }
+
+    .about__img {
+        max-width: 340px;
+        min-width: 100%;
+    }
+}
+
+@media screen and (max-width: 329px) {
+    .hero__advantages-description {
+        font-size: 15px;
+    }
+
+    .hero__title {
+        line-height: 50px;
+    }
+}
